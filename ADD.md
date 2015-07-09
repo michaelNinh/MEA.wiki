@@ -18,3 +18,9 @@ Technical_
 External Services: Parse
 View Controllers: One for each screen
 Data Models: User, Post, Flag Content 
+
+![classes/controllers/views/models](https://drive.google.com/a/babson.edu/file/d/0B_9KMaWBYT0KRFNtNTN4b0NCWTQ/view?usp=sharing)
+
+![initial designs](https://drive.google.com/a/babson.edu/file/d/0B_9KMaWBYT0KM1NuTlRHbm4tYnc/view?usp=sharing)
+
+![screen flow](https://drive.google.com/a/babson.edu/file/d/0B_9KMaWBYT0KV0pVYmVzNDd6dlE/view?usp=sharing)
